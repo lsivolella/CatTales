@@ -33,7 +33,7 @@ public class PlayerMovementController : MonoBehaviour
     private Vector2 lookDirection = new Vector2(0, -1);
     public Vector2 GetLookDirection { get { return lookDirection; } }
 
-    // Cached Raycast Variables
+    // Cached Dialogue Variables
     private bool isEngagedInConversation;
     public bool IsEngagedInConversation { get { return isEngagedInConversation; } }
     RaycastHit2D npcRaycastHit;

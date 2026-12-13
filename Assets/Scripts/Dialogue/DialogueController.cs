@@ -15,9 +15,9 @@ public class DialogueController : MonoBehaviour
 
     // Queue is a type of list that operates by FIFO (First In First Out)
     private Queue<string> sentences;
-    private bool isConversationActive;
-    public bool IsConversationActive { get { return isConversationActive; } 
-                            private set { isConversationActive = false; } }
+    private bool isConversationActive = false;
+    public bool IsConversationActive { get { return isConversationActive; }
+        private set { isConversationActive = value; } }
 
     // Start is called before the first frame update
     void Start()
