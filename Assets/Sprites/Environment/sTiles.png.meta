@@ -561,7 +561,7 @@ TextureImporter:
       213: -4774473112275713842
     second: sTiles_185
   externalObjects: {}
-  serializedVersion: 11
+  serializedVersion: 12
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -578,9 +578,12 @@ TextureImporter:
     externalNormalMap: 0
     heightScale: 0.25
     normalMapFilter: 0
+    flipGreenChannel: 0
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -590,8 +593,8 @@ TextureImporter:
   textureSettings:
     serializedVersion: 2
     filterMode: 0
-    aniso: -1
-    mipBias: -100
+    aniso: 1
+    mipBias: 0
     wrapU: 1
     wrapV: 1
     wrapW: 1
@@ -612,10 +615,15 @@ TextureImporter:
   textureType: 8
   textureShape: 1
   singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
   maxTextureSizeSet: 0
   compressionQualitySet: 0
   textureFormatSet: 0
+  ignorePngGamma: 0
   applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 1
   platformSettings:
   - serializedVersion: 3
     buildTarget: DefaultTexturePlatform
@@ -627,6 +635,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 3
@@ -639,6 +648,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 3
@@ -651,6 +661,33 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
@@ -3942,9 +3979,165 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-  spritePackingTag: 
+    nameFileIdTable:
+      sTiles_0: 4006012578889292976
+      sTiles_1: 622990384404355452
+      sTiles_10: 4171689562641036935
+      sTiles_100: 5597340973429740609
+      sTiles_101: -56771375170435401
+      sTiles_102: -4412859884514769599
+      sTiles_103: 7097308917418444083
+      sTiles_104: -1213752502294292357
+      sTiles_105: -3994404068252690033
+      sTiles_106: -5626355505788089370
+      sTiles_107: -8604446869701499284
+      sTiles_108: -262846025329256836
+      sTiles_109: 5242018885892610073
+      sTiles_11: -4557120199206714774
+      sTiles_110: 6588484534935947229
+      sTiles_111: 3775356349357180096
+      sTiles_112: -3209273979024551463
+      sTiles_113: 3993754522896541571
+      sTiles_114: -8914531115471619012
+      sTiles_115: 6074845187597377529
+      sTiles_116: -4286016808868189310
+      sTiles_117: 3410820412372623963
+      sTiles_118: 3378108650530344835
+      sTiles_119: 6391616470405117950
+      sTiles_12: 7525883651247528496
+      sTiles_120: -4372936687000705858
+      sTiles_121: -7851323821533533281
+      sTiles_122: -1888592901580670575
+      sTiles_123: 1922999326034682912
+      sTiles_124: -7172991842923919253
+      sTiles_125: -2604791729912089210
+      sTiles_126: -3382687677580484463
+      sTiles_127: -4911326032285799239
+      sTiles_128: -1801107353341275199
+      sTiles_129: -123536745183344786
+      sTiles_13: -6679398331347896541
+      sTiles_130: -2659372498347728131
+      sTiles_131: -8711786422785033607
+      sTiles_132: -7627439700642942091
+      sTiles_133: -7758724603153003858
+      sTiles_134: -7378090832323976806
+      sTiles_135: 2202364819226109281
+      sTiles_136: -9011331889606677298
+      sTiles_137: 4334379688535206974
+      sTiles_138: -594264494886827020
+      sTiles_139: -4492384584144802975
+      sTiles_14: 2670260148457540582
+      sTiles_140: -9211286916583831411
+      sTiles_141: -1451645137720979926
+      sTiles_142: -5938244199370104701
+      sTiles_143: 4744491908823889114
+      sTiles_144: 8410706540249532282
+      sTiles_145: 8184383099729620764
+      sTiles_146: 4976927694088135082
+      sTiles_147: 4731586641355738018
+      sTiles_148: -7033764077397117268
+      sTiles_149: -3918653204725139067
+      sTiles_15: -7070820911419404827
+      sTiles_150: 4213038601296186638
+      sTiles_151: 3565177172228034462
+      sTiles_152: -4783903812312351658
+      sTiles_153: -6813440505957831071
+      sTiles_154: -7872303618361834766
+      sTiles_155: -338086560917375762
+      sTiles_16: -3158990599977788912
+      sTiles_17: -6355742598414401535
+      sTiles_18: -7273587136355348952
+      sTiles_19: 3343861404299284452
+      sTiles_2: -2558430627679157086
+      sTiles_20: -2454433979646085294
+      sTiles_21: -1876618671392498955
+      sTiles_22: 8326390907546373843
+      sTiles_23: 8023529144864415376
+      sTiles_24: 1898602773744195315
+      sTiles_25: -6720755135693235008
+      sTiles_26: 4289949110178764275
+      sTiles_27: -2987638805315089610
+      sTiles_28: -4187042380128186218
+      sTiles_29: -31579473874501896
+      sTiles_3: -4608769073915086549
+      sTiles_30: -3321296635988148578
+      sTiles_31: -1677476398021620011
+      sTiles_32: 5134612331701924877
+      sTiles_33: -8028916330823947722
+      sTiles_34: -7907630154683450168
+      sTiles_35: -4338714392555863314
+      sTiles_36: -4712309754037338036
+      sTiles_37: 1633735762083254836
+      sTiles_38: 3011020173093695499
+      sTiles_39: 1940640510763877013
+      sTiles_4: -5817654867367981918
+      sTiles_40: -139662205035657120
+      sTiles_41: 1474834200589549404
+      sTiles_42: 8367409789321505208
+      sTiles_43: -2270724650619337029
+      sTiles_44: 540897896643362651
+      sTiles_45: -2663885964410452426
+      sTiles_46: -4357908050887114197
+      sTiles_47: -8371016135230220694
+      sTiles_48: 3557927450037569943
+      sTiles_49: -4002078843922147592
+      sTiles_5: -1700062573527357152
+      sTiles_50: 2094034733833683110
+      sTiles_51: -6345719247949408045
+      sTiles_52: 5846353912100687877
+      sTiles_53: 6670351256655039341
+      sTiles_54: -3422824136852275503
+      sTiles_55: 3627640927711355032
+      sTiles_56: -4815837887809769804
+      sTiles_57: 6860916313402933914
+      sTiles_58: -6952644113748399437
+      sTiles_59: 336062232561415953
+      sTiles_6: 590907186782781168
+      sTiles_60: -8664539585530402547
+      sTiles_61: 7088616512025236697
+      sTiles_62: -5425873766774525740
+      sTiles_63: 7415350093457225152
+      sTiles_64: -7546332578588408434
+      sTiles_65: -7455941324052541510
+      sTiles_66: 3153519873342216403
+      sTiles_67: -8136839068021897566
+      sTiles_68: -9201414878880541891
+      sTiles_69: 8011488090509453117
+      sTiles_7: -4434059215166758472
+      sTiles_70: -2399592438758897227
+      sTiles_71: 1526256909987142123
+      sTiles_72: 7244038740405817839
+      sTiles_73: -5854583652488313157
+      sTiles_74: 114764359348923778
+      sTiles_75: 2459805237574884280
+      sTiles_76: -47211333517112583
+      sTiles_77: 4347550470721681835
+      sTiles_78: -7562062548827812792
+      sTiles_79: -1369531834885536740
+      sTiles_8: 397068169171969456
+      sTiles_80: 3904255256701443591
+      sTiles_81: -5625136180450961519
+      sTiles_82: -6140693797520789100
+      sTiles_83: 7290599334071068980
+      sTiles_84: 2635515711248021265
+      sTiles_85: 3325356514729941703
+      sTiles_86: -8486318543759820800
+      sTiles_87: -845846928961871042
+      sTiles_88: -5597942971296763619
+      sTiles_89: 7801706167317613181
+      sTiles_9: -6698650968138604564
+      sTiles_90: 4772605347743330438
+      sTiles_91: -2192897908270146529
+      sTiles_92: 3148689111289483310
+      sTiles_93: 4947687136170102801
+      sTiles_94: 5080929229250906422
+      sTiles_95: -3920967164790204252
+      sTiles_96: -3683652451875469934
+      sTiles_97: -1726435803466896869
+      sTiles_98: 6356233600618104928
+      sTiles_99: 5923605192125410532
+  mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  pSDShowRemoveMatteOption: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 

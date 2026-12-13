@@ -72,7 +72,7 @@ TextureImporter:
       213: -8530536759454540728
     second: sExplode_strip_8
   externalObjects: {}
-  serializedVersion: 11
+  serializedVersion: 12
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -89,9 +89,12 @@ TextureImporter:
     externalNormalMap: 0
     heightScale: 0.25
     normalMapFilter: 0
+    flipGreenChannel: 0
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -101,8 +104,8 @@ TextureImporter:
   textureSettings:
     serializedVersion: 2
     filterMode: 0
-    aniso: -1
-    mipBias: -100
+    aniso: 1
+    mipBias: 0
     wrapU: 1
     wrapV: 1
     wrapW: 1
@@ -123,10 +126,15 @@ TextureImporter:
   textureType: 8
   textureShape: 1
   singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
   maxTextureSizeSet: 0
   compressionQualitySet: 0
   textureFormatSet: 0
+  ignorePngGamma: 0
   applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 1
   platformSettings:
   - serializedVersion: 3
     buildTarget: DefaultTexturePlatform
@@ -138,6 +146,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 3
@@ -150,6 +159,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 3
@@ -162,6 +172,33 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
@@ -351,7 +388,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: a9e50022bca1b3cd0800000000000000
-      internalID: -2577436901988344166
+      internalID: -7487781280380145852
       vertices: []
       indices: 
       edges: []
@@ -372,7 +409,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 86950adb780d485c0800000000000000
-      internalID: -4214014069891376792
+      internalID: 4393750574324153406
       vertices: []
       indices: 
       edges: []
@@ -435,7 +472,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: a946dd35f472a8850800000000000000
-      internalID: 6379955043786646682
+      internalID: -2577436901988344166
       vertices: []
       indices: 
       edges: []
@@ -582,7 +619,7 @@ TextureImporter:
       tessellationDetail: 0
       bones: []
       spriteID: 84cdc4593027d9980800000000000000
-      internalID: -8530536759454540728
+      internalID: -4214014069891376792
       vertices: []
       indices: 
       edges: []
@@ -597,9 +634,29 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-  spritePackingTag: 
+    nameFileIdTable:
+      sExplode_strip_0: -2577436901988344166
+      sExplode_strip_1: -7487781280380145852
+      sExplode_strip_10: -1216222426486284224
+      sExplode_strip_11: 6796054154213111747
+      sExplode_strip_12: -5175194064748534240
+      sExplode_strip_13: -3276415635325605985
+      sExplode_strip_14: 535464352306922149
+      sExplode_strip_15: 6928011427347986306
+      sExplode_strip_16: 6026886496550738380
+      sExplode_strip_17: 9012374014448046318
+      sExplode_strip_18: -5949316199386839057
+      sExplode_strip_19: -6128841990847757677
+      sExplode_strip_2: 8330250417095829569
+      sExplode_strip_3: -5531663013213495794
+      sExplode_strip_4: 8321005601124830667
+      sExplode_strip_5: -2032045094427393505
+      sExplode_strip_6: 4426715186649140634
+      sExplode_strip_7: -8913036310015892946
+      sExplode_strip_8: -4214014069891376792
+      sExplode_strip_9: 4393750574324153406
+  mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  pSDShowRemoveMatteOption: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 

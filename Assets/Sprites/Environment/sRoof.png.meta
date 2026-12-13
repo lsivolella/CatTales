@@ -144,7 +144,7 @@ TextureImporter:
       213: -5697248526712260149
     second: sRoof_46
   externalObjects: {}
-  serializedVersion: 11
+  serializedVersion: 12
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -161,9 +161,12 @@ TextureImporter:
     externalNormalMap: 0
     heightScale: 0.25
     normalMapFilter: 0
+    flipGreenChannel: 0
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -172,9 +175,9 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: -1
-    aniso: -1
-    mipBias: -100
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
     wrapU: 1
     wrapV: 1
     wrapW: 1
@@ -195,10 +198,15 @@ TextureImporter:
   textureType: 8
   textureShape: 1
   singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
   maxTextureSizeSet: 0
   compressionQualitySet: 0
   textureFormatSet: 0
+  ignorePngGamma: 0
   applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 1
   platformSettings:
   - serializedVersion: 3
     buildTarget: DefaultTexturePlatform
@@ -210,6 +218,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 3
@@ -222,6 +231,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 3
@@ -234,6 +244,33 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
@@ -1236,9 +1273,56 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-  spritePackingTag: 
+    nameFileIdTable:
+      sRoof_0: -5025264757646957508
+      sRoof_1: -3013444914510289042
+      sRoof_10: -1955193407095066110
+      sRoof_11: -5999103433310133511
+      sRoof_12: -1051583720450141970
+      sRoof_13: -8974405921083981792
+      sRoof_14: -7332709818100792922
+      sRoof_15: 9183054741269138640
+      sRoof_16: -2473010517215621154
+      sRoof_17: -7771908540850696482
+      sRoof_18: -846012988205861579
+      sRoof_19: 6352758369451350401
+      sRoof_2: -4203527217573194979
+      sRoof_20: -2794304238814210284
+      sRoof_21: -1750126210525061670
+      sRoof_22: -4588867401072290786
+      sRoof_23: -6560051478301913332
+      sRoof_24: -5445777282521064650
+      sRoof_25: -8940917269490347898
+      sRoof_26: -5110920250886109725
+      sRoof_27: 8911800023348445528
+      sRoof_28: 2507460493315687859
+      sRoof_29: 1969111759039576092
+      sRoof_3: 8202702530064419552
+      sRoof_30: -2582651154225197552
+      sRoof_31: 2821649128524377929
+      sRoof_32: -2763373460042430936
+      sRoof_33: 9050491116278010195
+      sRoof_34: 2084691772225682618
+      sRoof_35: 6668811962338651171
+      sRoof_36: -2962997199367051144
+      sRoof_37: 5140415296508416486
+      sRoof_38: -640822146738210700
+      sRoof_39: 8864307659479275032
+      sRoof_4: 114752189865640632
+      sRoof_40: -7665835716906047505
+      sRoof_41: -3508295550125752609
+      sRoof_42: -228202807370282594
+      sRoof_43: 145587479032236829
+      sRoof_44: 1246316997767765571
+      sRoof_45: -3416381728771306653
+      sRoof_46: -5697248526712260149
+      sRoof_5: 6841552914076495989
+      sRoof_6: -2332773971699047313
+      sRoof_7: 5452707225274006367
+      sRoof_8: 3693581011759367266
+      sRoof_9: 5404759914138367373
+  mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  pSDShowRemoveMatteOption: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 

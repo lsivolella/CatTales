@@ -252,7 +252,7 @@ TextureImporter:
       213: -6018603913998902369
     second: sTilesCave_82
   externalObjects: {}
-  serializedVersion: 11
+  serializedVersion: 12
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -269,9 +269,12 @@ TextureImporter:
     externalNormalMap: 0
     heightScale: 0.25
     normalMapFilter: 0
+    flipGreenChannel: 0
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -281,8 +284,8 @@ TextureImporter:
   textureSettings:
     serializedVersion: 2
     filterMode: 0
-    aniso: -1
-    mipBias: -100
+    aniso: 1
+    mipBias: 0
     wrapU: 1
     wrapV: 1
     wrapW: 1
@@ -303,10 +306,15 @@ TextureImporter:
   textureType: 8
   textureShape: 1
   singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
   maxTextureSizeSet: 0
   compressionQualitySet: 0
   textureFormatSet: 0
+  ignorePngGamma: 0
   applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 1
   platformSettings:
   - serializedVersion: 3
     buildTarget: DefaultTexturePlatform
@@ -318,6 +326,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 3
@@ -330,6 +339,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   - serializedVersion: 3
@@ -342,6 +352,33 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
@@ -2100,9 +2137,92 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-  spritePackingTag: 
+    nameFileIdTable:
+      sTilesCave_0: 2047140431487846980
+      sTilesCave_1: -1609307164935948712
+      sTilesCave_10: -4433825925236951744
+      sTilesCave_11: -5629899940371125154
+      sTilesCave_12: 2471571934124984127
+      sTilesCave_13: -3201827743744283057
+      sTilesCave_14: -7727378993521610116
+      sTilesCave_15: -8156938071812530083
+      sTilesCave_16: -8442743228438035925
+      sTilesCave_17: -8195789198280496751
+      sTilesCave_18: -4748518385991897714
+      sTilesCave_19: -58252150315741395
+      sTilesCave_2: -3333480472436488928
+      sTilesCave_20: -4862149086989966001
+      sTilesCave_21: -3895188701711141899
+      sTilesCave_22: -9198694729869334067
+      sTilesCave_23: 4857718072686863752
+      sTilesCave_24: -5467397722233909616
+      sTilesCave_25: -1558963603228256069
+      sTilesCave_26: 3962087023682431235
+      sTilesCave_27: 1652307621295078685
+      sTilesCave_28: -3588681258983122737
+      sTilesCave_29: -7891775746159702534
+      sTilesCave_3: 4065231798170529492
+      sTilesCave_30: -306188759005486850
+      sTilesCave_31: -1657277431858723869
+      sTilesCave_32: -7980838737420469793
+      sTilesCave_33: -6186681600490112519
+      sTilesCave_34: 5758008787382628243
+      sTilesCave_35: 6333342754337850610
+      sTilesCave_36: 2971438784682506839
+      sTilesCave_37: -3321512779175472407
+      sTilesCave_38: -4043252830508290766
+      sTilesCave_39: -4812556304926549044
+      sTilesCave_4: -3451897883660970407
+      sTilesCave_40: 504843322299568365
+      sTilesCave_41: 116289449274159353
+      sTilesCave_42: 7767323299478113976
+      sTilesCave_43: -2882025456640835642
+      sTilesCave_44: 5322740236616556596
+      sTilesCave_45: -5329556480032952291
+      sTilesCave_46: 6661172279566776396
+      sTilesCave_47: 4985358299187722849
+      sTilesCave_48: 3007663600227220191
+      sTilesCave_49: -8912939188214340184
+      sTilesCave_5: -6746579573463103369
+      sTilesCave_50: -8866977725086125360
+      sTilesCave_51: -4246049862168642428
+      sTilesCave_52: -3874757703390778832
+      sTilesCave_53: 4574902503386185655
+      sTilesCave_54: -8237428936178179672
+      sTilesCave_55: 3656596451107197065
+      sTilesCave_56: -3944583400894413990
+      sTilesCave_57: -6098010629883675260
+      sTilesCave_58: 7247281637416999129
+      sTilesCave_59: -3224281628044788764
+      sTilesCave_6: 4175932715916869184
+      sTilesCave_60: -368753434856661942
+      sTilesCave_61: -5291599755954465578
+      sTilesCave_62: -2187606931995488657
+      sTilesCave_63: -3401108270556979681
+      sTilesCave_64: 6550416518444036008
+      sTilesCave_65: 2383895661863282967
+      sTilesCave_66: -5139341689038111247
+      sTilesCave_67: 301300243073016821
+      sTilesCave_68: 6906139029207531641
+      sTilesCave_69: -8497454990613060804
+      sTilesCave_7: -6671762459136070706
+      sTilesCave_70: -5942677640000640227
+      sTilesCave_71: -6631922993199695703
+      sTilesCave_72: -491814773203859128
+      sTilesCave_73: -1297591745704311605
+      sTilesCave_74: 9030294296914684046
+      sTilesCave_75: 4906481363667369354
+      sTilesCave_76: 1841688550381822898
+      sTilesCave_77: 3782166105818150851
+      sTilesCave_78: 7469878013224169276
+      sTilesCave_79: 8926865738164546047
+      sTilesCave_8: -7544078163539377154
+      sTilesCave_80: 5420316038608371432
+      sTilesCave_81: 3189492709431672381
+      sTilesCave_82: -6018603913998902369
+      sTilesCave_9: -1703500230953932379
+  mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  pSDShowRemoveMatteOption: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 
